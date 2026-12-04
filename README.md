@@ -12,6 +12,7 @@ Have something to add or change? Open a [pull request](https://github.com/barbea
 - [iOS apps (open-source)](#ios-apps-open-source)
 - [Desktop tools (open-source)](#desktop-tools-open-source)
 - [Desktop tools (proprietary)](#desktop-tools-proprietary)
+- [Web tools (open-source)](#web-tools-open-source)
 - [Web tools (proprietary)](#web-tools-proprietary)
 - [Libraries and interfaces](#libraries-and-interfaces)
 - [Data](#data)
@@ -75,11 +76,14 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 - **gLAB Lab** ([Download](https://gage.upc.es/gLAB/)) - Performs precise modeling of GNSS observables (pseudorange and carrier phase) at the centimetre level, allowing both standalone GPS positioning and PPP. Supports RINEX-3.00, SP3, ANTEX and SINEX, as well as GPS, Galileo, and GLONASS. Developed under an European Space Agency (ESA) contract by the Universitat Politecnica de Catalunya (UPC). Free to download.
 - **teqc** ([Download](https://www.unavco.org/software/data-processing/teqc/teqc.html)) - Translation, editing, and quality check of GNSS data in native and in RINEX/BINEX formats. Free to download. End-of-life as of February 25, 2019.
 
+### Web tools (open-source)
+
+- [Heliograph](https://acpatrick.github.io/heliograph/) ([Source code](https://github.com/acpatrick/heliograph-live)) - Live map of RTK reliability during solar storms across the lower 48 US states, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports. Source available under the PolyForm Noncommercial license.
+
 ### Web tools (proprietary)
 
 - [FixFinder](https://findrtk.com) - Directory of US RTK/NTRIP correction networks by state, free and paid, with a coverage check by address.
 - [GNSS-Radar](http://www.taroz.net/GNSS-Radar.html) - GNSS coverage simulator over time for any given location.
-- [Heliograph](https://acpatrick.github.io/heliograph/) - Live map of RTK reliability during solar storms across the lower 48, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports.
 - [HowToCreate GPS/GNSS log file parser](http://www.howtocreate.co.uk/tutorials/jsexamples/gnsslogparser.html) - Upload gnss_log output from GPSTest or Google's GnssLogger, or a CSV file containing the same columns. The tool processes the data, and applies a static Kalman filter to refine the position of the GNSS device, much better than basic averaging, since it can use the estimated accuracy for weighting.
 
 ### Libraries and interfaces
