@@ -12,6 +12,7 @@ Have something to add or change? Open a [pull request](https://github.com/barbea
 - [iOS apps (open-source)](#ios-apps-open-source)
 - [Desktop tools (open-source)](#desktop-tools-open-source)
 - [Desktop tools (proprietary)](#desktop-tools-proprietary)
+- [Web tools (open-source)](#web-tools-open-source)
 - [Web tools (proprietary)](#web-tools-proprietary)
 - [Libraries and interfaces](#libraries-and-interfaces)
 - [Data](#data)
@@ -74,6 +75,10 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 - **GFZRNX - RINEX GNSS Data Conversion and Manipulation Toolbox** [Download](https://dataservices.gfz-potsdam.de/panmetaworks/showshort.php?id=escidoc:1577894) - Supports various translation, conversion, and quality check operations on RINEX data.
 - **gLAB Lab** ([Download](https://gage.upc.es/gLAB/)) - Performs precise modeling of GNSS observables (pseudorange and carrier phase) at the centimetre level, allowing both standalone GPS positioning and PPP. Supports RINEX-3.00, SP3, ANTEX and SINEX, as well as GPS, Galileo, and GLONASS. Developed under an European Space Agency (ESA) contract by the Universitat Politecnica de Catalunya (UPC). Free to download.
 - **teqc** ([Download](https://www.unavco.org/software/data-processing/teqc/teqc.html)) - Translation, editing, and quality check of GNSS data in native and in RINEX/BINEX formats. Free to download. End-of-life as of February 25, 2019.
+
+### Web tools (open-source)
+
+- [Heliograph](https://acpatrick.github.io/heliograph/) ([Source code](https://github.com/acpatrick/heliograph-live)) - Live map of RTK reliability during solar storms across the lower 48 US states, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports. Source available under the PolyForm Noncommercial license.
 
 ### Web tools (proprietary)
 
