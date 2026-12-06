@@ -85,6 +85,7 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 - [FixFinder](https://findrtk.com) - Directory of US RTK/NTRIP correction networks by state, free and paid, with a coverage check by address.
 - [GNSS-Radar](http://www.taroz.net/GNSS-Radar.html) - GNSS coverage simulator over time for any given location.
 - [HowToCreate GPS/GNSS log file parser](http://www.howtocreate.co.uk/tutorials/jsexamples/gnsslogparser.html) - Upload gnss_log output from GPSTest or Google's GnssLogger, or a CSV file containing the same columns. The tool processes the data, and applies a static Kalman filter to refine the position of the GNSS device, much better than basic averaging, since it can use the estimated accuracy for weighting.
+- [PosFlow GNSS Tools](https://posflow.ai/tools) - Free client-side GNSS engineering utilities (RINEX 2/3/4 header & ANTEX radome inspector, NMEA-0183 XOR/GeoJSON parser, RTCM 3 CRC-24Q/ARP frame decoder, GPS Week/DOY/RINEX 3 filename converter) running locally without file uploads, plus cloud RINEX QC, format conversion, and PPP/PPK workflows.
 
 ### Libraries and interfaces
 
