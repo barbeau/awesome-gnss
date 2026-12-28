@@ -108,6 +108,7 @@ CGGTTS is used in remote clock comparison, by mean of common satellite vehicle i
 - [tightly-coupled-gnss-imu-fgo](https://github.com/inuex35/tightly-coupled-gnss-imu-fgo) - Tightly-coupled GNSS RTK + IMU on GTSAM factor graphs: double-differenced code/carrier with LAMBDA ambiguity resolution and fix-and-hold, IMU preintegration, and between-satellite single-differenced Doppler. Results are reproducible end-to-end on the open PPC-Dataset urban Tokyo drives.
 - [libgnss++](https://github.com/rsasaki0109/gnssplusplus-library) - A modern C++20 GNSS toolkit for SPP, RTK, and PPP positioning, with Python bindings, Docker, and ROS 2 support.
 - [gnss_gpu](https://github.com/rsasaki0109/gnss_gpu) - GPU-accelerated GNSS positioning for dense urban areas, using CUDA particle filters with NLOS rejection based on ray tracing against 3D city models.
+- [nvmt](https://github.com/abduallahmohamed/nvmt) - Python tracker that fuses IMU, GNSS, compass and wheel-speed measurements arriving at different rates and with delay, and keeps tracking through GNSS outages.
 - [simt-gnss](https://github.com/QuazarMedia/simt-gnss) - Kotlin GNSS engine for Android and the JVM that turns raw GNSS measurements into positions: broadcast navigation message decoding, RTCM 3, weighted least squares, TDCP/Doppler Kalman filtering, and RTK with LAMBDA. Used by the native Android app SIMT ([Google Play](https://play.google.com/store/apps/details?id=app.simt)). [How it was built](https://blog.simt.space/posts/how-we-built-an-open-source-gnss-engine-for-android/).
 
 ### Data
@@ -196,6 +197,7 @@ https://ieeexplore.ieee.org/abstract/document/10081330
 
 - [Global Navigation Satellite Systems - Education Curriculum](http://www.unoosa.org/pdf/icg/2013/Ed_GNSS_eBook.pdf) by United Nations Office for Outer Space Affairs. Good glossary of GNSS terms.
 - [GNSS Data Processing books](https://gage.upc.edu/en/learning-materials/library/gnss-books) by UPC/gAGE - Theory and exercises to learn GNSS data processing (e.g., range modelling, navigation equations, Kalman filter).
+- [The Field Guide to Non-Visual Motion Tracking](https://abduallahmohamed.com/nvmt/) by Abduallah Mohamed and Christian Claudel - Free PDF with code. Covers GNSS error sources, loosely and tightly coupled GNSS/INS fusion, late measurements and GNSS outages, on real walking and driving data.
 
 ### Lists
 
