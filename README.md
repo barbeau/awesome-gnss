@@ -79,6 +79,7 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 ### Web tools (open-source)
 
 - [Heliograph](https://acpatrick.github.io/heliograph/) ([Source code](https://github.com/acpatrick/heliograph-live)) - Live map of RTK reliability during solar storms across the lower 48 US states, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports. Source available under the PolyForm Noncommercial license.
+- [Kestrel Autonomy](https://kestrel-autonomy.com/gps-denied-drone-simulator) ([Source code](https://github.com/Darthh/kestrel-autonomy)) - Browser-based UAV simulator for GPS outages and GNSS pseudorange faults. Compare estimated and true positions and examine receiver autonomous integrity monitoring (RAIM). MIT license.
 
 ### Web tools (proprietary)
 
@@ -108,6 +109,7 @@ CGGTTS is used in remote clock comparison, by mean of common satellite vehicle i
 - [libgnss++](https://github.com/rsasaki0109/gnssplusplus-library) - A modern C++20 GNSS toolkit for SPP, RTK, and PPP positioning, with Python bindings, Docker, and ROS 2 support.
 - [gnss_gpu](https://github.com/rsasaki0109/gnss_gpu) - GPU-accelerated GNSS positioning for dense urban areas, using CUDA particle filters with NLOS rejection based on ray tracing against 3D city models.
 - [nvmt](https://github.com/abduallahmohamed/nvmt) - Python tracker that fuses IMU, GNSS, compass and wheel-speed measurements arriving at different rates and with delay, and keeps tracking through GNSS outages.
+- [simt-gnss](https://github.com/QuazarMedia/simt-gnss) - Kotlin GNSS engine for Android and the JVM that turns raw GNSS measurements into positions: broadcast navigation message decoding, RTCM 3, weighted least squares, TDCP/Doppler Kalman filtering, and RTK with LAMBDA. Used by the native Android app SIMT ([Google Play](https://play.google.com/store/apps/details?id=app.simt)). [How it was built](https://blog.simt.space/posts/how-we-built-an-open-source-gnss-engine-for-android/).
 
 ### Data
 - [Android smartphones high accuracy GNSS datasets](https://www.kaggle.com/google/android-smartphones-high-accuracy-datasets) by Google - Datasets collected from multiple Android phones, accompanied with high accuracy ground truth. This dataset has 39 traces collected from Pixel 4, Pixel 4 XL, and Xiaomi Mi8. They contain CN0, carrier phase, Doppler rate, satellite transmit time, signal arrival time, and other raw GNSS measurements of L1, L5 channels from GPS, Galileo, GLONASS, Beidou, and QZSS. Precise location ground truth files collected using NovAtel SPAN system are provided. Part of the [Google Smartphone Decimeter Challenge at ION GNSS+ 2021](https://developer.android.com/guide/topics/sensors/google_open_dataset_challenge.pdf).
