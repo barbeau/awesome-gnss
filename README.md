@@ -12,6 +12,7 @@ Have something to add or change? Open a [pull request](https://github.com/barbea
 - [iOS apps (open-source)](#ios-apps-open-source)
 - [Desktop tools (open-source)](#desktop-tools-open-source)
 - [Desktop tools (proprietary)](#desktop-tools-proprietary)
+- [Web tools (open-source)](#web-tools-open-source)
 - [Web tools (proprietary)](#web-tools-proprietary)
 - [Libraries and interfaces](#libraries-and-interfaces)
 - [Data](#data)
@@ -70,15 +71,22 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 - **TinkerRTKWiFiNetwork** ([Source code](https://github.com/Tinkerbug-Robotics/TinkerRTKWiFiNetwork)) - Arduino sketches for the TinkerRTK base station and rover communicating over a WiFi network.
 
 ### Desktop tools (proprietary)
-
+- **AnyLocate** ([Download](https://anylocate.app)) - Software-defined GNSS signal simulator that drives a commodity SDR (HackRF, bladeRF, LimeSDR, ADALM-Pluto, USRP). Generates GPS, Galileo, GLONASS and BeiDou signals in real time, supports moving trajectories, and can record and replay live sky signals. Free tier available, paid tiers for longer daily runtime and additional constellations.
 - **GFZRNX - RINEX GNSS Data Conversion and Manipulation Toolbox** [Download](https://dataservices.gfz-potsdam.de/panmetaworks/showshort.php?id=escidoc:1577894) - Supports various translation, conversion, and quality check operations on RINEX data.
 - **gLAB Lab** ([Download](https://gage.upc.es/gLAB/)) - Performs precise modeling of GNSS observables (pseudorange and carrier phase) at the centimetre level, allowing both standalone GPS positioning and PPP. Supports RINEX-3.00, SP3, ANTEX and SINEX, as well as GPS, Galileo, and GLONASS. Developed under an European Space Agency (ESA) contract by the Universitat Politecnica de Catalunya (UPC). Free to download.
 - **teqc** ([Download](https://www.unavco.org/software/data-processing/teqc/teqc.html)) - Translation, editing, and quality check of GNSS data in native and in RINEX/BINEX formats. Free to download. End-of-life as of February 25, 2019.
 
+### Web tools (open-source)
+
+- [Heliograph](https://acpatrick.github.io/heliograph/) ([Source code](https://github.com/acpatrick/heliograph-live)) - Live map of RTK reliability during solar storms across the lower 48 US states, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports. Source available under the PolyForm Noncommercial license.
+- [Kestrel Autonomy](https://kestrel-autonomy.com/gps-denied-drone-simulator) ([Source code](https://github.com/Darthh/kestrel-autonomy)) - Browser-based UAV simulator for GPS outages and GNSS pseudorange faults. Compare estimated and true positions and examine receiver autonomous integrity monitoring (RAIM). MIT license.
+
 ### Web tools (proprietary)
 
 - [GNSS-Radar](https://github.com/taroz/GNSS-Radar) - GNSS coverage simulator over time for any given location. *(Note: Original website http://www.taroz.net/GNSS-Radar.html is no longer available)*
+- [FixFinder](https://findrtk.com) - Directory of US RTK/NTRIP correction networks by state, free and paid, with a coverage check by address.
 - [HowToCreate GPS/GNSS log file parser](http://www.howtocreate.co.uk/tutorials/jsexamples/gnsslogparser.html) - Upload gnss_log output from GPSTest or Google's GnssLogger, or a CSV file containing the same columns. The tool processes the data, and applies a static Kalman filter to refine the position of the GNSS device, much better than basic averaging, since it can use the estimated accuracy for weighting.
+- [PosFlow GNSS Tools](https://posflow.ai/tools) - Free client-side GNSS engineering utilities (RINEX 2/3/4 header & ANTEX radome inspector, NMEA-0183 XOR/GeoJSON parser, RTCM 3 CRC-24Q/ARP frame decoder, GPS Week/DOY/RINEX 3 filename converter) running locally without file uploads, plus cloud RINEX QC, format conversion, and PPP/PPK workflows.
 
 ### Libraries and interfaces
 
@@ -97,6 +105,11 @@ CGGTTS is used in remote clock comparison, by mean of common satellite vehicle i
 - [RTK - Rust](https://github.com/rtk-rs/gnss-rtk) - Precise Positioning in Rust. 
 - [sidereon](https://github.com/neilberkman/sidereon) - One engine for GNSS positioning (SPP/RTK/PPP), astrodynamics (SGP4, conjunction, covariance propagation), and the data formats (RINEX 2/3/4, RTCM 3 MSM, SP3, NTRIP, NMEA, RINEX QC), with native Rust, Python, C, WebAssembly, and Elixir interfaces over a single Rust core. Cross-validated against Vallado, IGS, IERS, teqc, RTKLIB, and PROJ; in-browser demo at https://sidereon.dev.
 - [FusionCore](https://github.com/manankharwar/fusioncore) - A ROS 2 UKF fusing GPS, IMU, and wheel odometry with adaptive noise estimation and outlier rejection for robust outdoor robot localization.
+- [tightly-coupled-gnss-imu-fgo](https://github.com/inuex35/tightly-coupled-gnss-imu-fgo) - Tightly-coupled GNSS RTK + IMU on GTSAM factor graphs: double-differenced code/carrier with LAMBDA ambiguity resolution and fix-and-hold, IMU preintegration, and between-satellite single-differenced Doppler. Results are reproducible end-to-end on the open PPC-Dataset urban Tokyo drives.
+- [libgnss++](https://github.com/rsasaki0109/gnssplusplus-library) - A modern C++20 GNSS toolkit for SPP, RTK, and PPP positioning, with Python bindings, Docker, and ROS 2 support.
+- [gnss_gpu](https://github.com/rsasaki0109/gnss_gpu) - GPU-accelerated GNSS positioning for dense urban areas, using CUDA particle filters with NLOS rejection based on ray tracing against 3D city models.
+- [nvmt](https://github.com/abduallahmohamed/nvmt) - Python tracker that fuses IMU, GNSS, compass and wheel-speed measurements arriving at different rates and with delay, and keeps tracking through GNSS outages.
+- [simt-gnss](https://github.com/QuazarMedia/simt-gnss) - Kotlin GNSS engine for Android and the JVM that turns raw GNSS measurements into positions: broadcast navigation message decoding, RTCM 3, weighted least squares, TDCP/Doppler Kalman filtering, and RTK with LAMBDA. Used by the native Android app SIMT ([Google Play](https://play.google.com/store/apps/details?id=app.simt)). [How it was built](https://blog.simt.space/posts/how-we-built-an-open-source-gnss-engine-for-android/).
 
 ### Data
 - [Android smartphones high accuracy GNSS datasets](https://www.kaggle.com/google/android-smartphones-high-accuracy-datasets) by Google - Datasets collected from multiple Android phones, accompanied with high accuracy ground truth. This dataset has 39 traces collected from Pixel 4, Pixel 4 XL, and Xiaomi Mi8. They contain CN0, carrier phase, Doppler rate, satellite transmit time, signal arrival time, and other raw GNSS measurements of L1, L5 channels from GPS, Galileo, GLONASS, Beidou, and QZSS. Precise location ground truth files collected using NovAtel SPAN system are provided. Part of the [Google Smartphone Decimeter Challenge at ION GNSS+ 2021](https://developer.android.com/guide/topics/sensors/google_open_dataset_challenge.pdf).
@@ -132,6 +145,7 @@ CGGTTS is used in remote clock comparison, by mean of common satellite vehicle i
 - [*GNSS Analysis Tools from Google*](https://insidegnss.com/gnss-analysis-tools-from-google/) by Inside GNSS - Discussion of Google's [GPS Measurement Tools](https://github.com/google/gps-measurement-tools) suite.
 - [Improving urban GPS accuracy for your app](https://www.gpsworld.com/google-to-improve-urban-gps-accuracy-for-apps/) by Frank van Diggelen and Jennifer Wang at Google - Description of Google's improvements to the fused location provider using 3D mapping aided corrections.
 - [*Measuring GNSS Accuracy on Android devices*](https://medium.com/@sjbarbeau/measuring-gnss-accuracy-on-android-devices-6824492a1389) by Sean Barbeau - Discussion of *estimated* and *actual* accuracy on Android, including the feature in GPSTest to measure actual accuracy.
+- [*RTK fix ratio under tree canopy and rain: a field review*](https://gnss-solutions.com/rtk-fix-ratio-under-tree-canopy-rain-field-review/) by Eview GNSS - Review of 36 RTKPLOT screenshots from multi-receiver RTK sessions under tree canopy and rain (Septentrio mosaic-X5/mosaic-H), with fix ratios, data limitations and a test design for evaluating receivers under canopy.
 - [*SAR and GNSS, monitoring Earth from space*](https://medium.com/worldsensing-techblog/sar-and-gnss-monitoring-earth-from-space-24d12c31b3b) by Toni M. del Hoyo in Worldsensing's Tech Blog - Overview on Global Navigation Satellite systems and on Synthetic Aperture Radar
 - [*Using GNSS Raw Measurements on Android Devices*](https://galileognss.eu/wp-content/uploads/2018/05/Using-GNSS-Raw-Measurements-on-Android-devices.pdf) by GSA GNSS Raw Measurements Task Force - Technical discussion of how to determine a device's position based on raw pseudorange measurements provided via Android APIs.
 
@@ -183,6 +197,7 @@ https://ieeexplore.ieee.org/abstract/document/10081330
 
 - [Global Navigation Satellite Systems - Education Curriculum](http://www.unoosa.org/pdf/icg/2013/Ed_GNSS_eBook.pdf) by United Nations Office for Outer Space Affairs. Good glossary of GNSS terms.
 - [GNSS Data Processing books](https://gage.upc.edu/en/learning-materials/library/gnss-books) by UPC/gAGE - Theory and exercises to learn GNSS data processing (e.g., range modelling, navigation equations, Kalman filter).
+- [The Field Guide to Non-Visual Motion Tracking](https://abduallahmohamed.com/nvmt/) by Abduallah Mohamed and Christian Claudel - Free PDF with code. Covers GNSS error sources, loosely and tightly coupled GNSS/INS fusion, late measurements and GNSS outages, on real walking and driving data.
 
 ### Lists
 
