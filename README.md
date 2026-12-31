@@ -79,6 +79,7 @@ a Precise Position solver (SPP/PPP) and the formation of CGGTTS (special PVT) so
 ### Web tools (open-source)
 
 - [Heliograph](https://acpatrick.github.io/heliograph/) ([Source code](https://github.com/acpatrick/heliograph-live)) - Live map of RTK reliability during solar storms across the lower 48 US states, from hourly RTK runs between pairs of NOAA CORS stations, with a 2-day outlook and past storm reports. Source available under the PolyForm Noncommercial license.
+- [Hudhud](https://farsec.com.pk/drone-security-tools.html) ([Source code](https://github.com/farsecpk/hudhud)) - Browser-based drone and receiver log checker for signs of GNSS spoofing and jamming. Reads u-blox .ubx, PX4 .ulg, ArduPilot .bin and MAVLink .tlog files on the user's device. MIT license.
 - [Kestrel Autonomy](https://kestrel-autonomy.com/gps-denied-drone-simulator) ([Source code](https://github.com/Darthh/kestrel-autonomy)) - Browser-based UAV simulator for GPS outages and GNSS pseudorange faults. Compare estimated and true positions and examine receiver autonomous integrity monitoring (RAIM). MIT license.
 
 ### Web tools (proprietary)
